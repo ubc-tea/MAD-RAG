@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime outputs and experiment results
+output/
+outputs/
+results/
+analysis/output/
+downloads/
+images/
+*.log
+nohup.out
+*.json
+*.jsonl
+*.pkl
+*.tar
+*.tar.gz
+*.zip
+!dataset/
+!dataset/*.jsonl
+
+# Generated visualizations and notebooks
+visualization/
+visulization/
+*.ipynb
+*.png
+*.jpg
+*.jpeg
+
+# Local environment
+.env
+.venv/
+venv/
